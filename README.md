@@ -1,6 +1,6 @@
 # Nada Salem
 **`Mechatronics Engineering @ University of Waterloo`**
 
-Hello! I'm a 3A Mechatronics Engineering student. Check out some of the hackathon and personal projects I have worked on below.
+Hello! I'm a 4A Mechatronics Engineering student.
 
 Find me on <a href = "https://www.linkedin.com/in/nada-h-salem/">LinkedIn!</a>
